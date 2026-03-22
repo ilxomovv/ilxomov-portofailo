@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ilxomov Yusufjon Baxromvich</title>
+    <link rel="shortcut icon" href="../image.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">Ilxomov Blog</a>
+                <ul class="nav-links">
+                    <li><a href="#home">Bosh Sahifa</a></li>
+                    <li><a href="#about">Haqimda</a></li>
+                    <li><a href="#services">Xizmatlar</a></li>
+                    <li><a href="#contact">Bog'lanish</a></li>
+                    <li><a href="#messages">Xabarlar</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-subtitle">Salom, men</span>
+                <h1>Ilxomov Yusufjon</h1>
+                <h2>HTML CSS JS & GAMER</h2>
+                <p>Men zamonaviy va sifatli veb-saytlar yarataman. Mijozlar uchun eng yaxshi yechimlarni taklif qilaman.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Bog'lanish</a>
+                    <a href="#services" class="btn btn-secondary">Nima ish qilamiz</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <div><img class="placeholder-image" src="../IMG_20251020_191737_473.jpg" alt=""></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Haqimda</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Men haqimda</h3>
+                    <p>Men tajribali veb-dasturchiman. 1 yildan ortiq vaqt davomida turli loyihalar ustida ishlaman. HTML, CSS, JavaScript, GitHub kabi texnologiyalarda ishlayman.</p>
+                    <p>Mijozlar bilan ishlashda ularning ehtiyojlarini tushunish va eng yaxshi yechimlarni taklif qilish muhimdir.</p>
+                    <div class="skills">
+                        <div class="skill-tag">HTML5</div>
+                        <div class="skill-tag">CSS3</div>
+                        <div class="skill-tag">JavaScript</div>
+                        <div class="skill-tag">GitHub</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Xizmatlar</h2>
+            <div class="services-grid">
+                
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>Web Dasturlash</h3>
+                    <p>Frontend texnologiyalari.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <h3>Sayt Tuzatish</h3>
+                    <p>Mavjud saytlarni takomillashtirish va xatolarni tuzatish.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    
+
+    <!-- Messages Section - Admin uchun -->
+    <section id="messages" class="messages">
+        <div class="container">
+            <h2 class="section-title">Xabarlar</h2>
+            <div id="messages-list" class="messages-list">
+                <p class="no-messages">Hozircha xabarlar yo'q</p>
+            </div>
+            <button onclick="loadMessages()" class="btn btn-secondary">Xabarlarni yangilash</button>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+        <div class="container">
+            <h2 class="section-title">Bog'lanish</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Keling, bog'lanaylik!</h3>
+                    <p>Har qanday savol yoki takliflar uchun menga xabar yuboring.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="icon">📧</span>
+                            <span><a href="https://mail.google.com/mail/aaalll00110011100@gmail.com">aaalll00110011100@gmail.com</a></span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">📍</span>
+                            <span>Jizzax, O'zbekiston</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Ismingiz" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea placeholder="Xabar" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Yuborish</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Ilxomov Yusufjon. Barcha huquqlar himoyalangan.</p>
+            <div class="social-links">
+                <a href="#">Telegram</a>
+                <a href="https://www.instagram.com/1.ilxomovv__/">Instagram</a>
+                <a href="#">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
